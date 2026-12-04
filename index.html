@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Event Registration</h1>
+        <p>Register now and be part of our exciting event!</p>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Select Event</label>
+            <select required>
+                <option value="">Choose an event</option>
+                <option>Web Development Workshop</option>
+                <option>AI and Machine Learning</option>
+                <option>Tech Fest 2026</option>
+            </select>
+
+            <label>Number of Participants</label>
+            <input type="number" min="1" placeholder="Enter number" required>
+
+            <button type="submit">Register Now</button>
+
+            <p id="message"></p>
+
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("registrationForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("message").innerHTML =
+                "Successfully Registered!";
+        });
+    </script>
+
+</body>
+</html>
